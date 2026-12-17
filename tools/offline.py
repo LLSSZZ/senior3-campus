@@ -1,4 +1,4 @@
-"""Build the standalone viewer from the same files as GitHub Pages (Python 3.9+)."""
+"""Build a self-contained campus viewer from the local web assets (Python 3.9+)."""
 from pathlib import Path
 from zipfile import ZipFile, ZIP_DEFLATED
 from base64 import b64encode
@@ -42,6 +42,9 @@ def inline_script(match):
 
 def main():
     html = (SITE / "index.html").read_text(encoding="utf-8")
+    # Keep the Three.js license with the HTML even when shared without the ZIP.
+    license_text = (SITE / "Three-LICENSE.txt").read_text(encoding="utf-8")
+    html = html.replace("</head>", "<!--\n" + license_text + "\n-->\n</head>", 1)
     html = re.sub(r"\?v=[A-Za-z0-9_-]+", "", html)
     html = html.replace('<link rel="preload" as="image" href="./cover.jpg">', "")
     html = html.replace('<link rel="stylesheet" href="./play.css">',
