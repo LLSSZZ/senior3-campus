@@ -1,8 +1,14 @@
 # 山西现代双语学校 · 高三级部漫游
 
-[打开在线漫游](https://sunny-campus-senior3-8q2m.supplepaper1.chatgpt.site)　·　[正门](docs/entrance-4k.webp)　[班旗](docs/wave-4k.webp)　[中庭](docs/court-4k.webp)　[西廊](docs/hall-4k.webp)
+**[进入校园漫游](https://llsszz.github.io/senior3-campus/)**　·　[下载离线网页（HTML，约 49 MB）](https://github.com/LLSSZZ/senior3-campus/releases/download/v10.1/senior3-campus.html)　·　[下载压缩版（ZIP，约 35 MB）](https://github.com/LLSSZZ/senior3-campus/releases/download/v10.1/senior3-campus-v10.1-offline.zip)
+
+手机和电脑都可以点「进入校园漫游」，在浏览器里选择「从正门出发」。
+
+想留一份在电脑上，可以下载 `senior3-campus.html`，双击文件即可漫游。模型、贴图和 13 张 4K 成图都在文件里，断网也能打开。若下载了 ZIP，请先解压，再双击 `index.html`。
 
 ![校前广场与两翼班旗](docs/plaza-4k.webp)
+
+[正门](docs/entrance-4k.webp)　·　[班旗](docs/wave-4k.webp)　·　[中庭](docs/court-4k.webp)　·　[西廊](docs/hall-4k.webp)
 
 ## 作者想说
 
@@ -31,7 +37,7 @@
 
 手机上用左侧摇杆移动，拖动画面转向，点右下角「跳跃」起跳。面对班旗时点提示即可查看口号并切换班级。
 
-## 本地运行
+## 从源码运行
 
 在项目根目录执行以下命令，然后打开 [本地预览](http://127.0.0.1:8000/)。
 
@@ -54,10 +60,6 @@ node tests/check.cjs --offline
 ```
 
 第二条命令也会生成 `build/senior3-campus-offline.zip`。测试覆盖模型分块、门、楼梯、班旗、跑跳和雪地脚印，加上 `--offline` 还会检查离线资源和图集跳转。
-
-## 部署
-
-将本目录内容提交到 GitHub 仓库，在 **Settings → Pages** 选 **Deploy from a branch**，选择包含这些文件的分支和 **/docs**，保存即可。也可直接把 `docs/` 的内容部署到静态服务器。详见 [GitHub Pages 发布源说明](https://docs.github.com/zh/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site)。
 
 ## 素材与范围
 
