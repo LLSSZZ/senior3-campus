@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#132724"><link rel="preload" as="image" href="./cover.jpg?v=flags22">
+<link rel="icon" href="./icon.svg" type="image/svg+xml"><title>高三级部 · 山西现代双语学校</title>
+<style>
+*{box-sizing:border-box}html,body{margin:0;width:100%;height:100%;overflow:hidden;background:#101917;color:#fffaf1;font:15px "PingFang SC","Microsoft YaHei",sans-serif;user-select:none;touch-action:none}button{font:inherit;color:inherit;background:none;cursor:pointer;border:none;outline-offset:5px;padding:0}button:disabled{opacity:.6;cursor:progress}button:hover{color:#ffda97}#view,#home,#hud,#veil,#menu{position:fixed;inset:0;width:100%;height:100%}#view{cursor:grab}#view:active{cursor:grabbing}#home{background:linear-gradient(0deg,#071414e0,#09181851 42%,transparent 75%),linear-gradient(100deg,#0313138a,transparent 52%),url('./cover.jpg?v=flags22') center 45%/cover;display:flex;flex-direction:column;justify-content:space-between;padding:6vh 6vw 8vh}#brand{font-weight:600;font-size:16px;letter-spacing:.14em;display:flex;align-items:center;gap:13px;text-shadow:0 1px 8px #0008}#brand b{border:1px solid #ffe1a7;border-radius:50%;font:23px STKaiti,serif;color:#fff1d4;width:40px;height:40px;display:grid;place-items:center;box-shadow:inset 0 0 0 3px #13302a80;background:#18413ec9}#brand span{font-size:13px;font-weight:400;border-left:1px solid #eee9;padding-left:14px}h1{font-family:"Songti SC",STSong,serif;font-weight:700;letter-spacing:.09em;font-size:clamp(52px,7.1vw,120px);margin:0 0 2.5vh;line-height:1.19}#home small{color:#ffdfac;letter-spacing:.25em;font-size:14px;font-weight:600;display:flex;align-items:center;gap:11px;margin-bottom:2.6vh}#home small:before{content:"";width:34px;height:1px;background:currentColor}
+#intro{margin-bottom:4.3vh;letter-spacing:.085em;color:#f3f3ef}.actions{display:flex;align-items:center;gap:28px}.go{background:#ffda99;color:#292519;font-weight:600;display:inline-flex;align-items:center;gap:32px;border-radius:6px;padding:15px 22px;letter-spacing:.07em}.go:hover{background:#ffeaca;color:#211e19}.actions svg{width:23px}#status{position:absolute;bottom:2.7vh;left:6vw;font-size:13px;color:#fff9df}#hud{pointer-events:none;background:linear-gradient(180deg,#10120b38,transparent 17%);text-shadow:0 2px 5px #10131088}#hud button{pointer-events:auto}
+#where{position:absolute;left:3.3vw;top:4.7vh;display:flex;align-items:center;gap:12px}#where strong{font:600 21px "Songti SC",serif;letter-spacing:.09em}#where i{border:1px solid #fff8;background:#101c1a66;border-radius:4px;font:bold 15px Georgia;color:#ffe2ad;padding:5px 9px}#where span{font-size:12px;letter-spacing:.15em;color:white;border-left:1px solid #fff9;padding-left:12px}
+#controls{position:absolute;right:3vw;top:4.2vh;display:flex;gap:8px}#controls button,#interact,#note{background:#0e211fab;backdrop-filter:blur(14px);border:1px solid #ffffff47;padding:9px 13px;font-size:13px;border-radius:7px}
+#aim{width:5px;height:5px;border-radius:50%;background:white;box-shadow:0 0 2px #000b;position:absolute;top:50%;left:50%;transform:translate(-50%,-50%)}#interact,#note{position:absolute;top:57%;left:50%;transform:translateX(-50%);white-space:nowrap;font-size:14px;line-height:1.5}#note{top:auto;bottom:5vh;max-width:94vw;white-space:normal;text-align:center}kbd{border-radius:4px;border:1px solid #fff7;background:#ffffff14;padding:2px 6px;font:600 13px Arial;color:#fff2ce}
+#radar{position:absolute;left:3vw;bottom:4.5vh;width:132px;height:132px;border-radius:50%;border:1px solid #fff9;box-shadow:0 3px 18px #0004;background:#132521a8;backdrop-filter:blur(14px)}#menu{display:flex;justify-content:flex-end;background:#0b181c55;backdrop-filter:blur(4px)}aside{background:#102220f7;padding:clamp(24px,4.2vw,65px);width:min(450px,100vw);overflow-y:auto;box-shadow:-14px 0 90px #0003}header,footer{display:flex;align-items:center;justify-content:space-between}header h2{font:600 29px "Songti SC",serif;margin:0}#close{font-size:28px}#dest{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin:26px 0 34px}#dest button{background:#e9ffff10;border:1px solid #d0d8cd30;border-radius:5px;text-align:left;padding:13px 10px;font-size:14px}#dest button:hover{background:#d4e6ce29}#dest em{font:14px Georgia;color:#f7cd8d;margin-right:8px}dl{display:grid;grid-template-columns:1.2fr 1fr;gap:12px;font-size:14px}dd{margin:0;color:#d7deda}dt{color:#ffdfaa}aside p{font-size:13px;color:#bed0c7;line-height:1.7;margin:23px 0}footer{border-top:1px solid #fff3;padding:20px 0;color:#f0dcba;font-size:14px}#veil{background:#fff5da;pointer-events:none;opacity:0;transition:opacity .39s}#joystick,#use{display:none}[hidden]{display:none!important}
+@media(max-width:740px),(pointer:coarse){#where span,#full,#radar{display:none}#controls button{font-size:12px;padding:8px}#controls{gap:5px}#where strong{font-size:15px}#brand{font-size:14px}#brand span{font-size:11px}#joystick{pointer-events:auto;display:grid;place-items:center;position:absolute;left:7vw;bottom:10vh;width:114px;height:114px;border:1px solid #fff9;border-radius:50%;background:#17302b4a}#knob{width:46px;height:46px;background:#fffffaaa;border-radius:50%}#note{bottom:2vh;width:84%;font-size:12px}#home{padding-bottom:11vh}#intro{font-size:13px;line-height:1.7}#dest button{font-size:13px}}
+dialog{border:none;color:#f8f3e9;background:#122825;border-radius:14px;padding:0;max-width:96vw}
+dialog::backdrop{background:#061616a6;backdrop-filter:blur(6px)}
+#daysDialog{width:362px}#dayForm{padding:29px}#dayForm h2{font:600 25px "Songti SC",serif;margin:0 0 13px}
+#dayForm p{font-size:13px;color:#b9c8c3;line-height:1.75;margin:0 0 13px}
+#dayForm label{display:flex;align-items:baseline;justify-content:center;gap:10px;color:#ffdfaa}
+#daysInput{background:#213d37;color:#ffdfaa;border:1px solid #f2d49d73;border-radius:8px;font:48px Georgia;width:125px;text-align:center;padding:6px}
+#range{width:100%;accent-color:#ffd695;margin:24px 0;touch-action:pan-x}
+#dayForm footer{padding-bottom:0}#dayForm .go{padding:10px 24px}
+#menu aside{padding:32px;touch-action:pan-y}#menu aside *{touch-action:pan-y}
+#tools{display:flex;gap:9px;margin:20px 0}
+#tools button{flex:1;padding:11px 3px;border:1px solid #dfc69566;border-radius:6px;font-size:14px;color:#ffdfa9}
+#dayValue{font-variant-numeric:tabular-nums}
+.floorRow{display:flex;gap:13px;padding:10px 0;border-top:1px solid #fff2}
+.floorRow strong{font:18px Georgia;color:#ffdfaa;line-height:30px}
+.floorRow section{display:grid;flex:1;grid-template-columns:repeat(4,1fr);gap:5px}
+.floorRow button{padding:7px 1px;font-size:13px;background:#ffffff0e;border-radius:4px}
+.floorRow .office{grid-column:span 2;background:#2b554a;color:#fff1ca}
+.floorRow button:hover,#tools button:hover{background:#426e5d}
+#dest{margin:14px 0 24px;gap:6px}#dest button{padding:10px 8px;font-size:13px}
+#menu h3{font-size:13px;color:#b9c8c3;letter-spacing:.08em;margin:20px 0 10px;font-weight:400}
+#real{max-width:100vw;max-height:100dvh;border-radius:0;background:#081412;width:100vw;height:100dvh;overflow:hidden}
+#real[open]{display:flex;align-items:center;justify-content:center;flex-direction:column;gap:12px;padding:12px}
+#real header,#real footer{max-width:1120px;width:95%;border:none;padding:0;gap:12px;font-size:13px}
+#real header strong{font:600 20px "Songti SC",serif;color:#ffdfa9}
+#leaveReal{font-size:23px;width:32px}
+#stage{position:relative;aspect-ratio:1702/1276;width:min(98vw,calc((100dvh - 133px)*1.3338));background:#151e1a}
+#stage>*{position:absolute;inset:0;width:100%;height:100%}#splatCanvas{cursor:grab}#splatCanvas:active{cursor:grabbing}
+#stage #splatState{display:grid;place-items:center;background:#13272370;text-shadow:0 2px 8px #000}
+#real footer div{display:flex;gap:14px;align-items:center}#real .go{padding:10px 13px}
+@media(max-width:760px),(max-height:510px){.actions{gap:14px;font-size:13px;flex-wrap:wrap}.actions .go{padding:13px;gap:10px}#real footer>span,#real header span{display:none}#real footer{justify-content:center}#menu aside{padding:22px}#controls{top:10vh}#real[open]{gap:5px}#stage{width:min(98vw,calc((100dvh - 102px)*1.3338))}}
+#gateLinks{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+#gateLinks button{font-size:13px;color:#fcf2d7;padding:10px 2px;border-radius:5px;background:#67482870;border:1px solid #f7c47848}
+#gateLinks button:hover{background:#705134}
+#menu .stairHeading{display:flex;align-items:center;justify-content:space-between}
+#stairFloor{font:inherit;color:#ffebc5;border:1px solid #d8c69565;background:#1c3934;border-radius:5px;padding:3px 8px}
+html,body{font-size:1rem;overscroll-behavior:none;-webkit-user-select:none}
+#home{padding-top:max(6dvh,env(safe-area-inset-top));padding-bottom:max(10dvh,56px);padding-left:max(6vw,env(safe-area-inset-left));background-color:#142824}
+#status{font-size:.9rem;left:max(6vw,env(safe-area-inset-left));bottom:max(2.3dvh,env(safe-area-inset-bottom));max-width:90vw;line-height:1.35;color:#fff}
+#status button{text-decoration:underline;color:#ffdd9d}
+#stairFloor{appearance:none;padding:6px 27px 6px 12px;background-image:linear-gradient(45deg,transparent 50%,#ffebc5 50%),linear-gradient(135deg,#ffebc5 50%,transparent 50%);background-position:calc(100% - 15px) 51%,calc(100% - 10px) 51%;background-size:5px 5px;background-repeat:no-repeat}
+#menu h3,#tools button,#gateLinks button,#dest button,.floorRow button,#real footer,#controls button{font-size:.875rem}
+#menu aside{padding-top:max(24px,env(safe-area-inset-top));padding-bottom:max(24px,env(safe-area-inset-bottom));padding-right:max(22px,env(safe-area-inset-right));overscroll-behavior:contain}
+#view,#splatCanvas,#joystick{touch-action:none}
+#real[open]{padding-left:max(12px,env(safe-area-inset-left));padding-right:max(12px,env(safe-area-inset-right))}
+#real header,#real footer{width:100%;max-width:1120px}
+#leaveReal{min-height:36px}
+@media (pointer:coarse),(max-width:740px){
+ .key,dl,#interact kbd{display:none}
+ #where{top:max(2.5dvh,env(safe-area-inset-top));left:max(4vw,env(safe-area-inset-left));gap:7px}
+ #where strong{font-size:1rem}
+ #controls{top:max(2dvh,env(safe-area-inset-top));right:max(3vw,env(safe-area-inset-right))}
+ #controls button{min-height:40px}
+ #intro{font-size:.9rem;margin-bottom:3.4dvh}
+ .actions{display:flex;flex-wrap:nowrap;gap:clamp(10px,4vw,20px);font-size:.9rem}
+ .actions button{min-height:44px}
+ .actions .go{padding:12px 15px}
+ #home{padding-bottom:max(12dvh,86px)}
+ #status{bottom:max(4.5dvh,calc(env(safe-area-inset-bottom) + 12px))}
+ #menu aside{width:min(100vw,450px);-webkit-overflow-scrolling:touch}
+ .floorRow button,#gateLinks button,#dest button,#tools button{min-height:42px}
+ #joystick{left:max(6vw,env(safe-area-inset-left));bottom:max(11dvh,calc(48px + env(safe-area-inset-bottom)))}
+ #note{font-size:.875rem;bottom:max(2dvh,env(safe-area-inset-bottom));pointer-events:none}
+ #interact{top:auto;bottom:max(16dvh,calc(70px + env(safe-area-inset-bottom)));right:max(4vw,env(safe-area-inset-right));left:auto;transform:none;min-height:48px;background:#162c29e8;color:#ffde9c;white-space:normal;max-width:50vw}
+ #real footer button{min-height:44px}
+}
+@media(max-width:590px){
+ #controls{top:calc(54px + env(safe-area-inset-top))}
+ #home{background-position:45% center}
+ #brand{letter-spacing:.07em;gap:9px}
+ #real footer div{gap:10px}
+}
+@media(max-height:500px){
+ #brand b{width:29px;height:29px;font-size:18px}
+ h1{font-size:clamp(38px,12dvh,62px)}
+ #home{padding-bottom:55px}
+ #status{bottom:18px}
+ #intro{margin-bottom:3dvh}
+ #joystick{bottom:11vh}
+ #note{width:auto;max-width:52vw}
+ #stage{width:min(95vw,calc((100dvh - 116px)*1.3338))}
+}
+</style><link rel="stylesheet" href="./play.css?v=jump10"></head>
+<body>
+<canvas id="view"></canvas>
+<section id="hud" hidden>
+ <div id="where"><i id="floor">1F</i><strong id="place">校前广场</strong><span>晴　☀</span></div>
+ <div id="controls"><button id="weather" title="切换天气 N">❄ 下雪</button><button id="bag" title="背包 B">背包</button><button id="lookReal" hidden>后排实景<span class="key"> R</span></button><button id="photo" title="保存当前画面 P">拍照</button><button id="full">全屏</button><button id="guide">地点与操作<span class="key">　M</span></button></div>
+ <div id="motion">
+  <button id="run" aria-pressed="false">奔跑</button>
+  <button id="jump" title="跳跃（空格）" aria-keyshortcuts="Space">跳跃</button>
+  <button id="fly" title="飞行 V" aria-pressed="false">飞行</button>
+  <button id="action" title="使用道具 X" hidden></button>
+ </div>
+ <div id="altitude" hidden><button id="rise">↑ 上升</button><button id="sink">↓ 下降</button></div>
+ <i id="aim"></i><div id="doorActions" hidden>
+ <span id="doorTitle"></span><div><button id="openIn">向内开<span class="key"> E</span></button><button id="openOut">向外开<span class="key"> O</span></button></div>
+ </div><button id="interact" hidden></button><div id="note" hidden></div>
+ <canvas id="radar" width="320" height="320"></canvas><div id="joystick"><div id="knob"></div></div>
+</section>
+<dialog id="callDialog" aria-label="校园亲情电话">
+  <div id="callHead"><small id="callWhere"></small><strong id="callStatus" aria-live="polite"></strong><time id="callTime"></time></div>
+  <div id="callBottom"><div id="conversation" hidden aria-live="polite">爸妈，我想你了....</div>
+  <button id="endCall"><svg width="23" height="23" viewBox="0 0 24 24" fill="currentColor"><path d="M1 13Q1 7 12 7T23 13l-1 3-5-1-1-4q-4-1-8 0l-1 4-5 1z"/></svg>挂断</button></div>
+ </dialog>
+ <dialog id="pack"><header><h2>随身背包</h2><button id="packClose" aria-label="关闭">×</button></header>
+ <div id="gear"></div><button id="emptyHand">收起道具</button></dialog>
+ <section id="home"><div class="mast"><div id="brand"><b>双</b>山西现代双语学校<span>南校高中</span></div>
+ <button id="showStills"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><circle cx="8" cy="9" r="1.6"/><path d="m3 18 6-5 4 3 4-6 5 6"/></svg>4K 图集</button></div>
+ <div><small>校园漫游　/　晴日与初雪</small><h1>高三级部</h1>
+ <div id="intro">从两排班旗之间走进校门，沿彩石小径去看中庭的中国地图。</div>
+ <div class="actions"><button class="go" id="enter" disabled>从正门出发</button><button id="snowStart" disabled>❄ 雪中回廊</button><button id="choose" disabled>选择地点</button><button id="startReal" disabled>后排实景</button></div></div>
+ <div id="status" aria-live="polite">正在准备漫游…</div>
+</section>
+<dialog id="flagView" aria-labelledby="flagTitle">
+ <div class="flagBar"><strong id="flagTitle"></strong><button id="flagClose" aria-label="关闭班旗">×</button></div>
+ <img id="unfurled" alt="">
+ <div class="flagBar"><button id="flagPrevious">← 上一班</button><span id="flagOrder" aria-live="polite"></span><button id="flagNext">下一班 →</button></div>
+</dialog>
+<dialog id="stills" aria-label="校园 4K 图集">
+ <div class="stillbar"><strong>晴日校园</strong><span>Blender　3840 × 2160</span><button id="closeStills" aria-label="关闭图集">×</button></div>
+ <a id="fullStill" target="_blank" rel="noopener" aria-label="打开原尺寸图片"><img id="still" alt=""></a>
+ <div class="stillbar"><div id="stillTabs" aria-label="切换取景"></div><button id="walkStill" class="go" disabled>到这里漫游</button></div>
+</dialog>
+<section id="menu" hidden><aside><header><h2>前往哪里</h2><button id="close" aria-label="关闭">×</button></header>
+ <div id="tools"><button id="menuReal">后排实景<span class="key">　R</span></button><button id="dayEdit">倒计时　<span id="dayValue">33 天</span>　✎</button></div>
+ <h3>北侧连廊 · 校园电话</h3><div id="phones" class="quick"></div>
+ <h3>一楼 · 阶梯教室</h3><div class="quick"><button id="hallDoor">北廊东侧门口</button><button id="hallRear">阶梯教室后排</button></div>
+ <h3 class="stairHeading"><label for="stairFloor">楼梯入口</label><select id="stairFloor" aria-label="楼梯所在楼层"><option value="1">一楼</option><option value="2">二楼</option><option value="3">三楼</option><option value="4" selected>四楼</option></select></h3><div id="gateLinks"></div>
+ <h3>点选班级或办公室，前往门口</h3><div id="directory"></div>
+ <h3>校园取景</h3><div id="dest"></div>
+ <dl><dt>空格</dt><dd>跳跃，飞行时上升</dd><dt>V / Q</dt><dd>起飞或降落 / 下降</dd><dt>B / X / N</dt><dd>背包 / 使用 / 天气</dd><dt>W A S D</dt><dd>行走</dd><dt>Shift + 行走</dt><dd>快跑</dd><dt>鼠标 / 方向键</dt><dd>环顾四周</dd><dt>E / O</dt><dd>内开 / 外开，再按关门</dd><dt>T / R</dt><dd>改天数 / 后排实景</dd><dt>1 – 4</dt><dd>前往楼层</dd><dt>5 / 6</dt><dd>正门左梯 / 右梯</dd><dt>7 / 8</dt><dd>西侧内梯 / 东侧内梯</dd><dt>0 / G</dt><dd>正门 / 庭院</dd><dt>H / P</dt><dd>隐藏界面 / 拍照</dd><dt>Esc / M</dt><dd>释放鼠标 / 菜单</dd></dl>
+ <p>从门外面向大门，门厅左右各有一座楼梯。北廊两端另有两座内梯，西侧紧邻四楼 25 班，东侧在对面。到半层平台，绕过扶手转身继续走。东廊中段还有一座半圆楼梯。触屏用左下摇杆移动，拖动画面转向。点奔跑切换速度，点跳跃或按空格起跳。飞行时可穿过建筑，按住上升或下降调整高度，点降落回到附近可站立的位置。点背包选道具，点右侧按钮使用。到三楼或四楼北侧连廊拿出校园电话卡，面向绿色话机刷卡，模拟给家里打电话。</p>
+ <footer><button id="quality">画质 · 精细</button><button id="back">返回封面</button></footer></aside></section>
+<dialog id="daysDialog"><form id="dayForm">
+ <h2>高考倒计时</h2><p>输入 0 到 99 的整数。中庭雕塑和 29 间教室会同时更新。</p>
+ <label><input id="daysInput" type="text" required inputmode="numeric" pattern="[0-9]{1,2}" aria-label="高考倒计时天数">天</label>
+ <input type="range" id="range" min="0" max="99" step="1" aria-label="调节天数">
+ <footer><button type="button" id="cancelDays">取消</button><button type="submit" class="go">保存天数</button></footer>
+</form></dialog>
+<dialog id="real">
+<header><strong>教室后排</strong><span>单视图高斯泼溅　·　217 万点</span><button id="leaveReal" aria-label="退出实景">×</button></header>
+<div id="stage"><canvas id="splatCanvas"></canvas><img id="original" decoding="async" alt="教室原片" hidden><span id="splatState">正在载入三维点位…</span></div>
+<footer><span>拖动或用方向键小幅移动，滚轮缩放。遮挡边缘可能出现空隙。</span><div><button id="compare">对照原片</button><button id="recenter">回正</button><button class="go" id="toWalk" disabled>进入可走动教室</button></div></footer>
+</dialog>
+
+<div id="veil"></div>
+
+<script>
+function failure(msg){
+ const el=document.getElementById('status');
+ el.textContent=msg+' ';
+ const b=document.createElement('button');b.textContent='重新加载';b.onclick=()=>location.reload();el.appendChild(b);
+}
+window.addEventListener('error',e=>{
+ if(e.target instanceof HTMLScriptElement||e.message&&document.getElementById('enter').disabled)
+  failure('加载未完成，请用新版 Safari 或 Chrome 打开。');
+},true);
+</script>
+<script defer src="./gallery.js?v=flags22"></script>
+<script defer src="./three.min.js"></script>
+<script defer src="./walk.js?v=flags22"></script>
+<script defer src="./winter.js?v=jump10"></script>
+<script defer src="./scene.js?v=notices9"></script>
+<script defer src="./real.js"></script>
+<script defer src="./play.js?v=jump10"></script>
+<script defer src="./phone.js"></script>
+<script defer src="./game.js?v=jump10"></script>
+</body></html>

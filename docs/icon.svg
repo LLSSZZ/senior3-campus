@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80">
+ <rect width="80" height="80" rx="19" fill="#112d28"/>
+ <circle cx="40" cy="40" r="32" fill="none" stroke="#ffda99" stroke-width="2"/>
+ <text x="40" y="53" text-anchor="middle" font-size="39" font-family="STKaiti,serif" fill="#ffedcb">双</text>
+</svg>
