@@ -1,0 +1,13 @@
+.DS_Store
+._*
+Thumbs.db
+__pycache__/
+*.py[cod]
+*.blend[0-9]*
+*.zip
+*.ply
+.openai/
+.env
+.env.*
+node_modules/
+build/
